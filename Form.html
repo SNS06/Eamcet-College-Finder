@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form with Border</title>
+    <style>
+        body {
+            display: flex; /* Enables Flexbox layout */
+            justify-content:center; /* Centers content horizontally */
+            align-items:normal; /* Centers content vertically */
+            background-image: url('https://th.bing.com/th/id/OIP.0v0YNDM7B4wJ4vD1UebaLQHaHa?rs=1&pid=ImgDetMain'); /* Replace with your image file */
+            background-size: cover; /* Ensures the image covers the entire background */
+            background-position:center; /* Centers the image */
+            background-repeat: no-repeat; /* Prevents the image from repeating */
+
+            margin: 0; /* Removes default margins */
+            
+        }
+        .hell {
+            border: 1px solid black; /* Adds a border to the form window.location.href='https://google.com';*/
+            border-radius: 30px; /* Rounds corners */
+             padding: 140px; /* Adds space inside the form */
+             height: inherit;
+             width: auto;
+            
+            background-color: #ffffff; /* Light background for the form */
+            font-size:large; /* Sets font size */
+             text-align: left; /* Ensures all text inside aligns left */
+   
+        }
+        
+       
+       
+    </style>
+</head>
+<body>
+    
+    <form class="hell" action="TQ.html">
+       <div style="text-decoration:dotted; color: blue;">
+        <h2>Registration Form</h2>
+    </div>
+   
+    Name:<br><input type="text" placeholder="Enter ur name:"><br><br>
+    Password:<br><input type="password" placeholder="Enter ur password:" required><br><br>
+    DOB:<br><input type="date" placeholder="Enter ur dob:"><br><br>
+    Gender:<br><input type="radio" name="male">Male
+    <input type="radio" name="female">Female<br><br>
+   Country:<br><select>
+    <option>---Select ur country---</option>
+    <option value="india">india</option>
+    <option value="america">USA</option>
+    <option value="Australia">Australia</option>
+    <option value="germany">Germany</option>
+    <option value="uk">UK</option>
+   </select><br><br>
+   Address:<br>
+   <textarea type="address" placeholder="Enter ur address" rows="10" cokls="10"></textarea><br><br>
+   <button type="submit">Submit</button>
+   
+  
+
+    </form>
+    
+</body>
+</html>
